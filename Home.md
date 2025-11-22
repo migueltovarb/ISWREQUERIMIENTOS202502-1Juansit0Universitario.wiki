@@ -45,17 +45,6 @@ Este repositorio corresponde al desarrollo del Sistema de Reserva de Salas, real
 - Prototipos, evidencias del desarrollo y resultados.
 - Conclusiones, aprendizajes y referencias utilizadas.
 
-## Índice
-- [1. Descripción General](1.-Descripción-General.md)
-- [2. Requerimientos de Interfaces](2.-Requerimientos-de-interfaces.md)
-- [3. Requisitos de Interfaz Externa](3.-Requisitos-de-Interfaz-Externa.md)
-- [4. Características del sistema](4.-Caracteristicas-del-sistema.md)
-- [5. Requisitos No Funcionales (RNF)](5.-Requisitos-No-Funcionales.md)
-  - [5.1 Requisitos de Rendimiento](5.1-Requisitos-de-Rendimiento.md)
-  - [5.2 Requisitos de Seguridad](5.2-Requisitos-de-Seguridad.md)
-  - [5.3 Atributos de Calidad](5.3-Atributos-de-Calidad.md)
-  - [5.4 Reglas de Negocio](5.4-Reglas-de-Negocio.md)
-
 ## Sobre el autor
 - Proyecto desarrollado por Juan Camilo López Díaz, estudiante de Ingeniería de Software.
 - Rol: análisis y documentación de requisitos, modelado de procesos e interfaces.
