@@ -1,14 +1,14 @@
-# Sistema de Reserva de Salas
+# SIGRES — Sistema Integrado de Gestión de Reservas de Salas
 
-Este repositorio corresponde al desarrollo del Sistema de Reserva de Salas, realizado para la asignatura de Ingeniería de Requisitos del segundo semestre del programa de Ingeniería de Software en la Universidad Cooperativa de Colombia.
+Este repositorio corresponde al desarrollo de SIGRES (Sistema Integrado de Gestión de Reservas de Salas), realizado para la asignatura de Ingeniería de Requisitos del segundo semestre del programa de Ingeniería de Software en la Universidad Cooperativa de Colombia.
 
 ## Descripción general del proyecto
-- El sistema de Reserva de Salas busca optimizar la gestión de espacios y recursos institucionales (salas, laboratorios, auditorios y equipos asociados).
+- SIGRES busca optimizar la gestión de espacios y recursos institucionales (salas, laboratorios, auditorios y equipos asociados).
 - Permite centralizar solicitudes, evitar conflictos de horarios y ofrecer visibilidad sobre disponibilidad en tiempo real.
 - Orienta la interacción entre administración, docentes, estudiantes y personal de apoyo mediante flujos claros, trazables y auditables.
 
 ## Objetivo general
-- Diseñar y documentar un sistema de información que gestione reservas de salas y recursos, garantizando seguridad de datos, trazabilidad de las operaciones y una usabilidad adecuada para sus diferentes tipos de usuarios.
+- Diseñar y documentar SIGRES como un sistema de información que gestione reservas de salas y recursos, garantizando seguridad de datos, trazabilidad de las operaciones y una usabilidad adecuada para sus diferentes tipos de usuarios.
 
 ## Objetivos específicos
 - Analizar requisitos funcionales y no funcionales del sistema.
@@ -44,6 +44,20 @@ Este repositorio corresponde al desarrollo del Sistema de Reserva de Salas, real
 - Especificaciones técnicas y decisiones arquitectónicas.
 - Prototipos, evidencias del desarrollo y resultados.
 - Conclusiones, aprendizajes y referencias utilizadas.
+
+## Índice
+- [1. Descripción General](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1Juansit0Universitario/wiki/1.-Descripción-General)
+- [2. Requerimientos de Interfaces](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1Juansit0Universitario/wiki/2.-Requerimientos-de-interfaces)
+- [3. Requisitos de Interfaz Externa](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1Juansit0Universitario/wiki/3.-Requisitos-de-Interfaz-Externa)
+- [4. Características del sistema](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1Juansit0Universitario/wiki/4.-Caracteristicas-del-sistema)
+- [5. Requisitos No Funcionales (RNF)](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1Juansit0Universitario/wiki/5.--Requisitos-No-Funcionales)
+  - 5.1 Requisitos de Rendimiento
+  - 5.2 Requisitos de Seguridad
+  - 5.3 Atributos de Calidad
+  - 5.4 Reglas de Negocio
+
+## Recursos visuales
+- [Wireframes de HUs](wireframes/index.html)
 
 ## Sobre el autor
 - Proyecto desarrollado por Juan Camilo López Díaz, estudiante de Ingeniería de Software.
