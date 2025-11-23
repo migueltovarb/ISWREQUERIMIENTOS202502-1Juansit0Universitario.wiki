@@ -56,9 +56,6 @@ Este repositorio corresponde al desarrollo de SIGRES (Sistema Integrado de Gesti
   - 5.3 Atributos de Calidad
   - 5.4 Reglas de Negocio
 
-## Recursos visuales
-- [Wireframes de HUs](wireframes/index.html)
-
 ## Sobre el autor
 - Proyecto desarrollado por Juan Camilo López Díaz, estudiante de Ingeniería de Software.
 - Rol: análisis y documentación de requisitos, modelado de procesos e interfaces.
