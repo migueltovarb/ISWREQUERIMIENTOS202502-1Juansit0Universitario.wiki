@@ -51,10 +51,6 @@ Este repositorio corresponde al desarrollo de SIGRES (Sistema Integrado de Gesti
 - [3. Requisitos de Interfaz Externa](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1Juansit0Universitario/wiki/3.-Requisitos-de-Interfaz-Externa)
 - [4. Características del sistema](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1Juansit0Universitario/wiki/4.-Caracteristicas-del-sistema)
 - [5. Requisitos No Funcionales (RNF)](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-1Juansit0Universitario/wiki/5.--Requisitos-No-Funcionales)
-  - 5.1 Requisitos de Rendimiento
-  - 5.2 Requisitos de Seguridad
-  - 5.3 Atributos de Calidad
-  - 5.4 Reglas de Negocio
 
 ## Sobre el autor
 - Proyecto desarrollado por Juan Camilo López Díaz, estudiante de Ingeniería de Software.
